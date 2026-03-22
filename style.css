@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton+SC&display=swap');
+
+*{
+        font-family: "Anton SC", sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+header{
+        background-color: rgb(43, 43, 144);
+        color:rgb(0, 0, 0);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+}
+.class_header{
+        background-color: rgb(43, 43, 144);
+        color:rgb(0, 0, 0);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+} 
+.ul{
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding-right: -900px;
+        margin-left: -600px; 
+    }
+a {
+        color: rgb(255, 255, 255);
+     }
+.logo{
+        width:150px ;
+ }
+h2{
+        display: flex;
+        justify-content: space-around;  
+    }
+.состав{
+        display: block;       
+        margin-left: auto;    
+        margin-right: auto;   
+    }
+.rtx{
+        padding-right: -400px;
+        margin-left: 400px;
+        font-size: 100px; 
+}
+.ryr{
+        width: 200px;
+       padding: -10000px;
+}
+.tyt{
+        font-size: 100px;
+}
+.about{
+        background-color: rgb(162, 203, 245);
+
+}
+.index{
+        background-color: white;
+}                  
+main{      
+        padding: 2%;
+}
+.cap{
+        display: flex;
+        justify-content: space-around;;
+
+}
+.rer{
+        width: 200px;
+        padding: -10000px;
+}
+.chto-to{
+        width: 500px;
+        display: flex;
+        justify-content: space-between;
+        padding: 50px;
+}
+.iron{
+        background-color: pink;
+}
+.to{
+        width: 10000px;
+        display: flex;
+        justify-content: flex-start;
+        margin: 0%;
+        
+}.chto{
+        width: 9000px;
+        display: flex;
+        justify-content: flex-end;
+        padding: auto;
+        
+}
+.thor_color{
+        background-color: lightgrey;
+}
+.hulk1{
+        width: 700px; 
+        display: flex;
+        justify-content: flex-start;       
+}
+.hulk2{
+        width: 700px;
+        display: flex;
+        justify-content: flex-end;
+
+}
+.hulk_color{
+        background-color: rgb(76, 125, 76);
+
+}
+.hulk_p{
+        padding:10px ;
+
+}
+.spider_color{
+        background-color: brown;
+}
+.spider_man{
+        display: flex;
+        justify-content: space-around;
+        
+}
+.text_spider{
+        padding: 10px;
+}
+.spider{
+        font-size: 100px;
+        display: flex;
+        justify-content: center;
+
+}
+.rar{
+        width: 100px;
+        display: flex;
+        justify-content: flex-start;
+        
+}
+.spider_p{
+        padding: 10px;
+}
+.ror{
+        width:300px;
+}
+.Natasha_color{
+        background-color: gray;
+}
+.natasha{
+        width: 450px;
+        display: flex;
+        justify-content: flex-start;
+}
+.natasgka{
+        display: flex;
+        line-height: 30px;
+
+}
+.iron_2{
+        font-size: 100px; 
+}
+.thor_2{
+        font-size: 100px;
+}
+.hulk{
+        font-size: 100px;
+}
+.vtorouul{
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding-right: -500px;
+        margin-left: 500px; 
+}
+.Hawkeye_color{
+        background-color: rgb(58, 13, 69);
+}
+.text_spider{
+        color:white;
+}.sorol{
+        width: 1000px;
+}
+.ryr{
+        width: 200px;
+}
+.Witch_color
